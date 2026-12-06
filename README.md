@@ -41,7 +41,7 @@ Telefonunuzun kamerasıyla okutun ya da bağlantıya dokunun.
 | **Kur'an ve sesli dinleme** | Arapça metin, okunuş, Diyanet ve Elmalılı mealleri, İngilizce çeviri; 114 sure; sadece okunuş, sadece meal ya da art arda dinleme. İsteğe bağlı çevrimdışı indirme. |
 | **Vaktin hadisi, Esmaül Hüsna** | Her vakitte ve her gün değişen kısa hadis (kaynağı altında yazılı); günün esması ve tam liste. |
 | **Zikirmatik** | Ses tuşlarıyla sayma, ana ekran widget'ı ve Android'de kilit ekranında sayma. |
-| **Günün Yaprağı** | Kopartmalı takvim yaprağı: hicri/rumi tarih, günün hadisi, bulunduğunuz yere göre vakitler ve Kıble saati. Ana ekran widget'ı olarak da var. |
+| **Günün Yaprağı** | Kopartmalı takvim yaprağı: hicri/rumi tarih, günün hadisi, bulunduğunuz yere göre vakitler, Kıble saati, ayın evresi ve ay doğuş/batış saatleri. Ana ekran widget'ı olarak da var. |
 | **Hava durumu** | Bulunduğunuz şehir için 3 günlük tahmin, internetsiz de son veriyle görünür. |
 | **Temalar ve erişilebilirlik** | 8 tema, ayarlanabilir yazı boyutu, yaşlılar için yüksek kontrastlı "Kolay Okuma" teması. Türkçe ve İngilizce arayüz. |
 | **Paylaşım** | Ayet ve hadisleri şık bir görsel kart olarak paylaşma. |
@@ -66,7 +66,7 @@ Telefonunuzun kamerasıyla okutun ya da bağlantıya dokunun.
 ## Kısaca nasıl yapıldı?
 
 - **Tek kod tabanı, iki platform:** arayüz ve iş mantığı Flutter (Dart) ile; Android ve iOS'a özgü işler (alarmlar, widget'lar) yerel Kotlin ve SwiftUI ile.
-- **Çevrimdışı öncelikli:** vakitler, kıble yönü, hicri/rumi takvim ve Kıble saati cihazda hesaplanır. Sunucu yoktur; yalnızca hava durumu, Kur'an metni/sesi ve harita karoları internetten gelir.
+- **Çevrimdışı öncelikli:** vakitler, kıble yönü, hicri/rumi takvim, Kıble saati ve ayın evresi/doğuş-batış saatleri cihazda hesaplanır. Sunucu yoktur; yalnızca hava durumu, Kur'an metni/sesi ve harita karoları internetten gelir.
 - **Güvenilir alarmlar:** Android'de tam zamanlı alarm, ön plan servisi ve kilit ekranı etkinliği; iOS'ta zamanlanmış yerel bildirimler.
 - **Widget'lar:** uygulama günlük verileri paylaşılan depoya yazar, Android (RemoteViews) ve iOS (WidgetKit) widget'ları oradan okur; gece yarısı kendi kendine yenilenir.
 - **Gizlilik:** hesap yok, konum cihazda kalır, yalnızca kimliksiz kullanım ölçümü var.

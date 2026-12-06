@@ -74,7 +74,7 @@ flowchart LR
     D -->|"timeline: gece yarısından sonra"| D
 ```
 
-- Uygulama, bir sonraki birkaç günün verisini bir kez paylaşılan depoya yazar. Widget o günün kaydını **kendisi seçer**; bu sayede uygulama açılmasa da gece yarısı yaprak ve vakitler doğru güne geçer.
+- Uygulama, önümüzdeki 30 günün verisini (vakitler, tarihler, yaprak) bir kez paylaşılan depoya yazar. Widget o günün kaydını **kendisi seçer**; bu sayede uygulama açılmasa da gece yarısı yaprak ve vakitler doğru güne geçer. Widget vakit hesaplayamadığı için bu pencere dolunca geri sayım boşalır; ilk sürümde 7 gün yazıyorduk, bir haftadan uzun açılmayan uygulamada widget "--:--:--" gösterince pencereyi 30 güne çıkardık.
 - Widget türleri: namaz vakitleri, zikirmatik ve Günün Yaprağı. Android'de vakit widget'ı iki boydadır (kompakt ve tam), iOS'ta vakit, zikir ve yaprak widget'ları ayrıdır.
 - Android'de her widget'ın bir **ayar düğmesi** vardır: renk, yazı rengi, şeffaflık gibi görünüm ayarları widget kimliğine göre ayrı saklanır.
 - iOS widget'ları sistem tarafından yeniden çizilir; uygulama, veri değişince zaman çizelgesinin yenilenmesini ister.

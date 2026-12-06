@@ -74,7 +74,7 @@ flowchart LR
     D -->|"timeline: after midnight"| D
 ```
 
-- The app writes the data for the next few days into shared storage once. The widget **picks the right day's entry itself**, so even if the app is never opened the page and times roll over correctly at midnight.
+- The app writes the next 30 days of data (prayer times, dates, leaf) into shared storage once. The widget **picks the right day's entry itself**, so even if the app is never opened the page and times roll over correctly at midnight. A widget cannot calculate prayer times, so the countdown runs dry when this window ends; we first wrote 7 days and, when a widget showed "--:--:--" for an app left closed for over a week, raised it to 30.
 - Widget types: prayer times, dhikr counter and Daily Leaf. On Android the prayer widget comes in two sizes (compact and full); on iOS the prayer, dhikr and leaf widgets are separate.
 - On Android every widget has a **settings button**: appearance options such as colors, text color and transparency are stored per widget ID.
 - iOS widgets are redrawn by the system; the app asks for the timeline to be refreshed when the data changes.

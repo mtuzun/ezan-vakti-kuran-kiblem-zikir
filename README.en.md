@@ -41,7 +41,7 @@ Scan with your phone's camera or tap the link.
 | **Quran and audio** | Arabic text, transliteration, Diyanet and Elmalılı Turkish meanings, English translation; 114 surahs; listen to recitation only, meaning only or both in turn. Optional offline download. |
 | **Hadith of the moment, Asma ul-Husna** | A short hadith that changes with every prayer and every day (source shown below it); the name of the day and the full list. |
 | **Dhikr counter** | Count with the volume keys, a home-screen widget, and on Android counting from the lock screen. |
-| **Daily Leaf** | A tear-off calendar page: Hijri/Rumi date, hadith of the day, prayer times for where you are and the "Qibla hour". Also available as a home-screen widget. |
+| **Daily Leaf** | A tear-off calendar page: Hijri/Rumi date, hadith of the day, prayer times for where you are, the "Qibla hour", the moon phase and moonrise/moonset times. Also available as a home-screen widget. |
 | **Weather** | A 3-day forecast for your city, still visible offline from the last data. |
 | **Themes and accessibility** | 8 themes, adjustable text size, a high-contrast "Easy Reading" theme for older users. Turkish and English interface. |
 | **Sharing** | Share verses and hadith as a nicely designed image card. |
@@ -68,7 +68,7 @@ Scan with your phone's camera or tap the link.
 ## How it is built, in short
 
 - **One codebase, two platforms:** UI and logic in Flutter (Dart); platform-specific work (alarms, widgets) in native Kotlin and SwiftUI.
-- **Offline first:** prayer times, Qibla direction, Hijri/Rumi calendars and the Qibla hour are computed on the device. There is no server; only weather, Quran text/audio and map tiles come from the internet.
+- **Offline first:** prayer times, Qibla direction, Hijri/Rumi calendars, the Qibla hour and the moon phase with moonrise/moonset are computed on the device. There is no server; only weather, Quran text/audio and map tiles come from the internet.
 - **Dependable alarms:** exact alarms, a foreground service and a lock-screen activity on Android; scheduled local notifications on iOS.
 - **Widgets:** the app writes daily data to shared storage and the Android (RemoteViews) and iOS (WidgetKit) widgets read it, rolling over to the next day at midnight on their own.
 - **Privacy:** no account, location stays on the device, only anonymous usage measurement.
