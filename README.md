@@ -21,12 +21,13 @@
 
 Telefonunuzun kamerasıyla okutun ya da bağlantıya dokunun.
 
-<table align="center">
-  <tr>
-    <td align="center"><a href="https://play.google.com/store/apps/details?id=com.metint.kiblem"><img src="images/qr-google-play.png" width="170" alt="Google Play QR kodu"></a><br><b>Android</b><br><a href="https://play.google.com/store/apps/details?id=com.metint.kiblem">Google Play</a></td>
-    <td align="center"><a href="https://apps.apple.com/app/id6828909864"><img src="images/qr-app-store.png" width="170" alt="App Store QR kodu"></a><br><b>iPhone</b><br><a href="https://apps.apple.com/app/id6828909864">App Store</a></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="images/qr-kodlar.png" width="420" alt="Google Play (Android) ve App Store (iPhone) QR kodları">
+</p>
+<p align="center">
+  <b>Android:</b> <a href="https://play.google.com/store/apps/details?id=com.metint.kiblem">Google Play</a> ·
+  <b>iPhone:</b> <a href="https://apps.apple.com/app/id6828909864">App Store</a>
+</p>
 
 ---
 
